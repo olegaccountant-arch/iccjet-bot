@@ -1,6 +1,6 @@
 # Daily Business Jet Listings
 
-Новых за сегодня: **3**
+Новых за сегодня: **2**
 
 ## Источники с ошибкой (не критично)
 - Controller: 403 for https://www.controller.com/listings/for-sale/jet-aircraft/3
@@ -9,14 +9,10 @@
 
 ## Новые объявления
 
-- **Dassault Falcon 900B**
+- **Dassault Falcon 6X**
   - Source: AvBuyer
-  - Link: https://www.avbuyer.com/aircraft/private-jets/dassault-falcon/900b/373721
+  - Link: https://www.avbuyer.com/aircraft/private-jets/dassault-falcon/6x/375280
 
-- **Boeing BBJ**
+- **Gulfstream G150**
   - Source: AvBuyer
-  - Link: https://www.avbuyer.com/aircraft/private-jets/boeing/bbj/374176
-
-- **Dassault Falcon 7X**
-  - Source: AvBuyer
-  - Link: https://www.avbuyer.com/aircraft/private-jets/dassault-falcon/7x/375032
+  - Link: https://www.avbuyer.com/aircraft/private-jets/gulfstream/g150/375277
