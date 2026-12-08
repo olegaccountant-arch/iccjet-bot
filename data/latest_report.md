@@ -9,6 +9,6 @@
 
 ## Новые объявления
 
-- **2014 Gulfstream G280**
-  - Source: GlobalAir
-  - Link: https://www.globalair.com/aircraft-for-sale/listing-detail/2014-gulfstream-g280-jets/142837
+- **Gulfstream G280**
+  - Source: AvBuyer
+  - Link: https://www.avbuyer.com/aircraft/private-jets/gulfstream/g280/375084
