@@ -1,6 +1,6 @@
 # Daily Business Jet Listings
 
-Новых за сегодня: **6**
+Новых за сегодня: **8**
 
 ## Источники с ошибкой (не критично)
 - Controller: 403 for https://www.controller.com/listings/for-sale/jet-aircraft/3
@@ -9,35 +9,40 @@
 
 ## Новые объявления
 
-- **Dassault Falcon 50**
+- **Bombardier Global Express**
   - Source: AvBuyer
-  - Link: https://www.avbuyer.com/aircraft/private-jets/dassault-falcon/50/375321
+  - Link: https://www.avbuyer.com/aircraft/private-jets/bombardier-global/express/375335
 
-- **Dassault Falcon 50EX**
+- **Cessna Citation CJ3+**
   - Source: AvBuyer
-  - Link: https://www.avbuyer.com/aircraft/private-jets/dassault-falcon/50ex/375316
+  - Link: https://www.avbuyer.com/aircraft/private-jets/cessna-citation/cj3-plus/375332
 
-- **Cessna Citation Excel**
+- **Cessna Citation M2**
   - Source: AvBuyer
-  - Link: https://www.avbuyer.com/aircraft/private-jets/cessna-citation/excel/375315
+  - Link: https://www.avbuyer.com/aircraft/private-jets/cessna-citation/m2/375331
 
-- **$62,000,000 2020
-                                        
-                                        Private Jet Bombardier Global 7500 Bombardier Global 7500 4619
-                                        Hrs 2020 18**
-  - Source: AeroClassifieds
-  - Link: https://www.aeroclassifieds.com/aircraft/business-jet/bombardier/global-7500/70008
+- **1997 Falcon 50EX**
+  - Source: GlobalAir
+  - Link: https://www.globalair.com/aircraft-for-sale/listing-detail/1997-falcon-50ex-jets/142604
 
-- **Make Offer 2004
-                                        
-                                        Private Jet Dassault Falcon 50EX Dassault Falcon 50 5570
-                                        Hrs 2004 9**
-  - Source: AeroClassifieds
-  - Link: https://www.aeroclassifieds.com/aircraft/business-jet/dassault/falcon-50/338
+- **Citation Sovereign+**
+  - Source: GlobalAir
+  - Link: https://www.globalair.com/aircraft-for-sale/listing-detail/citation-sovereignplus-jets/143287
 
-- **Make Offer 2025
+- **Citation Sovereign+**
+  - Source: GlobalAir
+  - Link: https://www.globalair.com/aircraft-for-sale/listing-detail/citation-sovereignplus-jets/143289
+
+- **$12,500,000 2009
                                         
-                                        Private Jet Dassault Falcon 6X Dassault Falcon 6X 479
-                                        Hrs 2025 14**
+                                        Private Jet Bombardier Challenger 300 Bombardier Challenger 300 3513
+                                        Hrs 2009 9**
   - Source: AeroClassifieds
-  - Link: https://www.aeroclassifieds.com/aircraft/business-jet/dassault/falcon-6x/021
+  - Link: https://www.aeroclassifieds.com/aircraft/business-jet/bombardier/challenger-300/20229
+
+- **Inquire 1994
+                                        
+                                        Private Jet Dassault Falcon 50 Dassault Falcon 50 6497
+                                        Hrs 1994 9**
+  - Source: AeroClassifieds
+  - Link: https://www.aeroclassifieds.com/aircraft/business-jet/dassault/falcon-50/250
