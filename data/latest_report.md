@@ -1,6 +1,6 @@
 # Daily Business Jet Listings
 
-Новых за сегодня: **3**
+Новых за сегодня: **0**
 
 ## Источники с ошибкой (не критично)
 - Controller: 403 for https://www.controller.com/listings/for-sale/jet-aircraft/3
@@ -9,14 +9,4 @@
 
 ## Новые объявления
 
-- **Cessna Citation Latitude**
-  - Source: AvBuyer
-  - Link: https://www.avbuyer.com/aircraft/private-jets/cessna-citation/latitude/375345
-
-- **Bombardier Global Express XRS**
-  - Source: AvBuyer
-  - Link: https://www.avbuyer.com/aircraft/private-jets/bombardier-global/express-xrs/375344
-
-- **Boeing BBJ**
-  - Source: AvBuyer
-  - Link: https://www.avbuyer.com/aircraft/private-jets/boeing/bbj/375343
+Сегодня новых объявлений не найдено (или источники были заблокированы).
