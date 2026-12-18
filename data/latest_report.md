@@ -1,6 +1,6 @@
 # Daily Business Jet Listings
 
-Новых за сегодня: **0**
+Новых за сегодня: **1**
 
 ## Источники с ошибкой (не критично)
 - Controller: 403 for https://www.controller.com/listings/for-sale/jet-aircraft/3
@@ -9,4 +9,9 @@
 
 ## Новые объявления
 
-Сегодня новых объявлений не найдено (или источники были заблокированы).
+- **Inquire 2019
+                                        
+                                        Private Jet Embraer Praetor 600 Embraer Praetor 600 2122
+                                        Hrs 2019 11**
+  - Source: AeroClassifieds
+  - Link: https://www.aeroclassifieds.com/aircraft/business-jet/embraer/praetor-600/55020106
