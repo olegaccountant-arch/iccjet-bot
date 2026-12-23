@@ -9,6 +9,6 @@
 
 ## Новые объявления
 
-- **Bombardier Challenger 350**
+- **Cessna Citation Mustang**
   - Source: AvBuyer
-  - Link: https://www.avbuyer.com/aircraft/private-jets/bombardier-challenger/350/375388
+  - Link: https://www.avbuyer.com/aircraft/private-jets/cessna-citation/mustang/375393
