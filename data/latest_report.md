@@ -1,6 +1,6 @@
 # Daily Business Jet Listings
 
-Новых за сегодня: **3**
+Новых за сегодня: **2**
 
 ## Источники с ошибкой (не критично)
 - Controller: 403 for https://www.controller.com/listings/for-sale/jet-aircraft/3
@@ -9,14 +9,13 @@
 
 ## Новые объявления
 
-- **Dassault Falcon 900EX**
+- **Embraer Praetor 600**
   - Source: AvBuyer
-  - Link: https://www.avbuyer.com/aircraft/private-jets/dassault-falcon/900ex/375402
+  - Link: https://www.avbuyer.com/aircraft/private-jets/embraer/praetor-600/375403
 
-- **Embraer Legacy 600**
-  - Source: AvBuyer
-  - Link: https://www.avbuyer.com/aircraft/private-jets/embraer/legacy-600/375401
-
-- **Cessna Citation CJ3+**
-  - Source: AvBuyer
-  - Link: https://www.avbuyer.com/aircraft/private-jets/cessna-citation/cj3-plus/375400
+- **Inquire 1997
+                                        
+                                        Private Jet Dassault Falcon 900EX Dassault Falcon 900 6053
+                                        Hrs 1997 13**
+  - Source: AeroClassifieds
+  - Link: https://www.aeroclassifieds.com/aircraft-for-sale/dassault-falcon-900ex
