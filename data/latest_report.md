@@ -9,13 +9,10 @@
 
 ## Новые объявления
 
-- **Embraer Praetor 600**
+- **Gulfstream G550**
   - Source: AvBuyer
-  - Link: https://www.avbuyer.com/aircraft/private-jets/embraer/praetor-600/375403
+  - Link: https://www.avbuyer.com/aircraft/private-jets/gulfstream/g550/375406
 
-- **Inquire 1997
-                                        
-                                        Private Jet Dassault Falcon 900EX Dassault Falcon 900 6053
-                                        Hrs 1997 13**
-  - Source: AeroClassifieds
-  - Link: https://www.aeroclassifieds.com/aircraft-for-sale/dassault-falcon-900ex
+- **Praetor 600**
+  - Source: GlobalAir
+  - Link: https://www.globalair.com/aircraft-for-sale/praetor-600
