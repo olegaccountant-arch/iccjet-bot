@@ -1,6 +1,6 @@
 # Daily Business Jet Listings
 
-Новых за сегодня: **2**
+Новых за сегодня: **0**
 
 ## Источники с ошибкой (не критично)
 - Controller: 403 for https://www.controller.com/listings/for-sale/jet-aircraft/3
@@ -9,10 +9,4 @@
 
 ## Новые объявления
 
-- **Gulfstream G550**
-  - Source: AvBuyer
-  - Link: https://www.avbuyer.com/aircraft/private-jets/gulfstream/g550/375406
-
-- **Praetor 600**
-  - Source: GlobalAir
-  - Link: https://www.globalair.com/aircraft-for-sale/praetor-600
+Сегодня новых объявлений не найдено (или источники были заблокированы).
